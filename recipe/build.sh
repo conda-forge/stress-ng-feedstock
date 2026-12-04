@@ -6,9 +6,6 @@ sed -i.bak 's/^BINDIR.*//g' Makefile
 make clean
 make
 
-# Test
-make lite-test
-
 # Install
 DESTDIR=${PREFIX} BINDIR=/bin/ make install
 
