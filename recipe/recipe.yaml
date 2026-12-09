@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: stress-ng
-  version: "0.22.01"
+  version: "0.22.03"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://github.com/ColinIanKing/stress-ng/archive/V${{ version }}.tar.gz
-  sha256: 67e75894da3f634b85992069b0a888893221a77a3db5e3293cdddd0b1c0d4705
+  sha256: b08a98459fd4570f0638315dd88ae0b29e117d19e46651349d81997a25335fc4
 
 build:
   ## osx builds will always fail because conda packages libaio, attr, libcap have no osx targets
   ## win is not officially supported by this package.
-  number: 1
+  number: 0
   skip: win or osx
 
 requirements:
